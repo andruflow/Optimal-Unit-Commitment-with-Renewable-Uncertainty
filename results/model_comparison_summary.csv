@@ -1,0 +1,11 @@
+Metric,Deterministic,Stochastic
+Total/Expected Cost (€),"589,669.87","601,010.97"
+Fuel Cost (€),"581,791.87","585,899.28"
+Startup Cost (€),"7,878.00","7,878.00"
+Coal Committed Hours,24,24
+CCGT Committed Hours,24,24
+OCGT Committed Hours,2,5
+Total Load Shedding (MWh),0,12.1
+Solve Time (s),0.008,0.008
+Variables,216,624
+Constraints,365,1037

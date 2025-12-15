@@ -1,0 +1,4 @@
+unit,Pmax_MW,Pmin_MW,fuel_cost_EUR_MWh,startup_cost_EUR,min_up_time_h,min_down_time_h,role
+Coal,270,100,35,5000,6,4,Base load
+CCGT,400,120,55,2500,4,3,Mid-merit
+OCGT,90,20,95,378,1,1,Peaker

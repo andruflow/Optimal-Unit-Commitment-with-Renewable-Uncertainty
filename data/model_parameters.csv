@@ -1,0 +1,7 @@
+parameter,value
+time_horizon_hours,24
+wind_capacity_MW,200
+demand_scale_factor,0.12
+VOLL_EUR_MWh,3000
+date_used,2021-01-15
+data_source,Irish SEM (PUBLICGEN/AI_Demand/ROI_Wind)
